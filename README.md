@@ -4,11 +4,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Mannava+Venkata+Karthikeya;AI%2FML+Engineer+%C2%B7+Computer+Vision+%C2%B7+Multi-Agent+Systems;4+Published+Indian+Patents+%C2%B7+5+Peer-Reviewed+Journal+Papers;National-Level+Table+Tennis+Athlete+(India+Rank+%235)" alt="Typing SVG" />
 
 **B.Tech CSE (Artificial Intelligence & Machine Learning) · SRM Institute of Science and Technology (`8.80 / 10 CGPA`)**  
-Guntur, Andhra Pradesh, India
 
 [![3D Portfolio](https://img.shields.io/badge/3D_Interactive_Portfolio-Repo-0ea5e9?style=for-the-badge&logo=threedotjs&logoColor=white)](https://github.com/Mvkarthikeya07/Portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-v-karthikeya-b26a2131b/)
-[![Email](https://img.shields.io/badge/Email-km4805%40srmist.edu.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:km4805@srmist.edu.in)
+[![Email](https://img.shields.io/badge/Email-km4805%40srmist.edu.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mvkarthikeya2005@gmail.com)
 
 </div>
 
