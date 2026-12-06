@@ -19,7 +19,7 @@
 
 | Published Patents | Peer-Reviewed Papers | End-to-End Projects | Industry Internships | Hackathons | Minor Project Score |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **4** *(All Published)* | **5** *(93/100 IJERT)* | **40+** *(Open Source)* | **5** *(On-site & Remote)* | **6** *(National & Intl.)* | **99 / 100** |
+| **4** *(All Published)* | **5** *(93/100 IJERT)* | **40+** *(Open Source)* | **5** *(On-site & Remote)* | **6** *(National & International.)* | **99 / 100** |
 
 ---
 
