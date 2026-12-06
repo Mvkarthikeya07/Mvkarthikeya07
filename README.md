@@ -3,9 +3,9 @@
 <!-- Animated Gradient Wave Hero Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,45:0c4a6e,100:312e81&height=210&section=header&text=Mannava%20Venkata%20Karthikeya&fontSize=38&fontColor=38BDF8&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%204%20Published%20Patents%20%E2%80%A2%205%20Journal%20Papers%20%E2%80%A2%2040%2B%20Projects&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Hero Wave Banner" />
 
-<!-- Animated Live Typing Subheader -->
+<!-- Animated Live Typing Terminal Subheader -->
 <a href="https://github.com/Mvkarthikeya07/Portfolio">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=%3E_Building+Real-Time+Edge+Computer+Vision+%26+ADAS+Perception+(91%25+mAP);%3E_Architecting+Multi-Agent+Concurrency+Control+%26+World+Models;%3E_4+Published+Indian+Patents+%7C+5+Peer-Reviewed+Papers+(93%2F100+IJERT);%3E_National-Level+Table+Tennis+Athlete+%E2%80%A2+India+Rank+%235+%E2%80%A2+Full+Scholarship" alt="Animated Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=%3E_Building+Real-Time+Edge+Computer+Vision+%26+ADAS+Perception+(91%25+mAP);%3E_Architecting+Cognitive+World+Models+%26+Multi-Agent+Concurrency+Control;%3E_4+Published+Indian+Patents+%7C+5+Peer-Reviewed+Papers+(93%2F100+IJERT);%3E_National-Level+Table+Tennis+Athlete+%E2%80%A2+India+Rank+%235+%E2%80%A2+Full+Scholarship" alt="Animated Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 
 ### ⚡ Executive Telemetry
 
-> Taking AI systems from **research formulation and patentable architecture** to **evaluated, real-time deployed software** across Computer Vision, Multi-Agent Orchestration, Edge Biometrics, and Explainable AI.
+> I take AI systems from **research formulation and patentable architecture** to **evaluated, real-time deployed software** across Computer Vision, Multi-Agent Orchestration, Edge Biometrics, Cognitive World Models, and Explainable AI.
 
 | Published Patents | Peer-Reviewed Papers | End-to-End Projects | Industry Internships | Hackathons | Minor Project Score |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -45,6 +45,40 @@
 
 ---
 
+### 🚀 Flagship Systems *(Pinned Below)*
+
+#### 1. `MHPF` — Modular Hybrid Perception Framework *(ADAS & Autonomous Driving)*
+> **91% mAP@0.5 · 86% Lane mIoU · <35 ms Latency @ 28 FPS (Edge GPU) · Zero LiDAR · 99/100 Minor Project · Tata InnoVent-27**
+- **Core Innovation — CDAF (Confidence-Driven Adaptive Fusion)**: Dynamically shifts perception authority in real time between classical computer vision (`CLAHE → Adaptive ROI → BEV → Sliding Window → Polynomial Fit`) and `YOLOv8s` based on live environmental confidence scoring.
+- **Validation & IP**: Validated across **45+ real-world driving scenarios**, deployable on **NVIDIA Jetson Orin** & **Qualcomm SA8155P** automotive SoCs, awarded **99/100** at SRM IST, and published as Indian Patent **`IN202641039229 A1`**.
+
+#### 2. `NEXUS-DMS` — Multimodal AI Driver Vigilance Framework *(Road Safety)*
+> **25–30 FPS on Standard CPU · 468-Point MediaPipe FaceMesh + YOLOv8 · 5-Layer False-Positive Filter · Twilio GPS/SMS**
+- **Multimodal Detection**: Computes Eye Aspect Ratio (`EAR < 0.25` for 15 frames), Mouth Aspect Ratio (`MAR ≥ 0.65` yawn gate), 4-point head-pose distraction (`|Δx| > 0.03`), and `YOLOv8` COCO-67 phone detection with **5 independent false-positive guards** (aspect ratio, min area, face IoU `> 0.35`, yawn suppression gate, confidence floor `≥ 50%`).
+- **Staged Escalation & GPS Cascade**: `t = 2.0s` non-blocking `pyttsx3` voice warning → `t = 3.5s` persistent looping Pygame buzzer (silences only when eyes reopen) → `t = 5.0s` emergency Twilio SMS with 3-provider GPS cascade (`ip-api.com → ipinfo.io → geocoder`) + Google Maps deep-link + Flask analytics dashboard.
+
+#### 3. `CityVerse` — Cognitive World Model for Autonomous Smart Cities *(Digital Twin & Planning)*
+> **RSSM (GRU + 64D Latent) · 100-Rollout MCTS Policy Planner · 6 Live APIs across 27 Global Cities · Zero Synthetic Jitter**
+- **World Model & MCTS Core**: Compresses `[1, 128]` live telemetry into a 64-dim latent state via a 3-layer MLP encoder + GRU dynamics (`StateDecoder` over **31 metrics** across 8 urban domains), paired with a **100-iteration UCB1 MCTS planner** exploring 24 interventions across 10 counterfactual scenarios.
+- **v2.1 Data Honesty Protocol**: Streams live physical telemetry concurrently (`asyncio + aiohttp`) from **TomTom Traffic**, **OpenAQ v3**, **US EIA**, **USGS Water**, **Socrata 911**, and **NASA Earthdata**, alongside PyTorch LSTM 24–168h forecasts and `YOLOv8s` live MJPEG traffic analytics.
+
+#### 4. `FINSAGE AI` — Autonomous Multi-Agent Financial Intelligence Platform *(SBI Hackathon 2026)*
+> **5-Agent LLM Orchestration · Gemini 2.5 Flash Vision Statement OCR · 30-Year Financial Digital Twin · What-If Simulator**
+- **Multi-Agent Pipeline**: Routes interactions across specialized **Understanding**, **Recommendation**, **Planning**, **Engagement**, and **Orchestrator** agents to extract financial profiles naturally through conversation without form friction.
+- **Core Capabilities**: Upload bank statement photos/CSVs for **Gemini Vision OCR** auto-categorization and statistical anomaly/fraud detection (`2σ+`), simulate 30-year net-worth & retirement trajectories, test loans/SIPs in the **What-If Simulator**, and build habits via gamified XP/streak challenges.
+
+#### 5. `J.A.R.V.I.S` — Autonomous AI Desktop Assistant *(OSC AI Build 1.0 Shortlisted)*
+> **Claude LLM Multi-Step Reasoning · ~1s End-to-End Latency · Always-On Wake Word · Full OS & Browser Automation**
+- **Event-Driven Agent**: Pairs always-on `"Hey Jarvis"` wake-word detection + Google STT + offline `pyttsx3` (~50ms output) with **Claude LLM** intent planning to execute multi-step OS workflows (`apps`, `files`, `mouse/keyboard`, `WhatsApp Web`, `YouTube element targeting`, `Weapon Mode`, and Windows Registry fuzzy app discovery).
+- **Competition Validation**: Shortlisted across **both Idea Submission and Build Phase elimination rounds** at **OSC AI Build 1.0** (*AI for Builders*).
+
+#### 6. `SmartAttend` — Mobile Face Recognition Attendance System *(Edge Security & EdTech)*
+> **YOLOv8s-Face + LBPH · 7/10 Temporal Consensus Filter · Auto-Retraining · Salted SHA-256 + OTP · Mobile MJPEG**
+- **Anti-Jitter Recognition**: Combines custom `yolov8s-face` localization with OpenCV `LBPH` recognition behind a **7-of-10 sliding-window voting filter** and background auto-retraining upon capturing 10 student samples.
+- **Full Multi-Role Platform**: Dedicated **Admin / Faculty / Student** Flask portals backed by **MySQL**, timetable-aware `PRESENT / LATE / ABSENT` automation, cryptographic `secrets` OTP + salted SHA-256 auth, Twilio SMS/SMTP alerts, and mobile front-camera MJPEG streaming.
+
+---
+
 ### 📚 Peer-Reviewed Journal Publications
 
 1. **A Data-Driven Framework for Student Retention and Academic Risk Prediction using Machine Learning**  
@@ -57,19 +91,6 @@
    *IJIRT (Vol. 12, Issue 6)* · Nov 2025 · [Read Paper ↗](https://ijirt.org/article?manuscript=187067)
 5. **Comparative Analysis of User-Based and Item-Based Collaborative Filtering Using the MovieLens Dataset**  
    *IJIREEICE (Vol. 13, Issue 11)* · Nov 2025 · [Read Paper ↗](https://ijireeice.com/papers/comparative-analysis-of-user-based-and-item-based-collaborative-filtering-using-the-movielens-dataset/)
-
----
-
-### 🚀 Flagship Open-Source Systems
-
-| System | Engineering Focus & Verified Highlights | Repository |
-| :--- | :--- | :---: |
-| **MHPF** | Confidence-Driven Adaptive Fusion (CDAF) between classical CV & YOLOv8 — **`91% mAP@0.5`**, **`86% lane mIoU`**, **`<35 ms @ 28 FPS`** on edge GPU, zero LiDAR, validated across 45+ scenarios (`99/100` Minor Project, Tata InnoVent-27). | [Repo ↗](https://github.com/Mvkarthikeya07/Modular-Hybrid-Perception-Framework-for-Real-Time-Lane-and-Traffic-Object-Detection) |
-| **NEXUS-DMS** | Real-time multimodal driver vigilance fusing MediaPipe FaceMesh (`EAR/MAR`, head pose) + YOLOv8 phone detection + multi-layer false-positive filter + Twilio GPS/SMS alerts (**`25–30 FPS` on CPU**). | [Repo ↗](https://github.com/Mvkarthikeya07/NEXUS-DMS-A-Multimodal-AI-Framework-for-Real-Time-Driver-Vigilance-Monitoring) |
-| **CityVerse** | Cognitive World Model for autonomous smart-city simulation, spatial reasoning, and multi-agent urban planning. | [Repo ↗](https://github.com/Mvkarthikeya07/CityVerse-A-Cognitive-World-Model-for-Autonomous-Smart-City-Simulation-and-Planning) |
-| **FINSAGE AI** | Autonomous multi-agent financial intelligence platform (Engagement Agent, Understanding Agent, What-If Simulator) built for **SBI Hackathon 2026**. | [Repo ↗](https://github.com/Mvkarthikeya07/FINSAGE-AI-Autonomous-Multi-Agent-Financial-Intelligence-Platform) |
-| **J.A.R.V.I.S** | Voice-controlled autonomous AI desktop assistant with wake-word detection & multi-step LLM reasoning (**Shortlisted in Idea & Build rounds, OSC AI Build 1.0**). | [Repo ↗](https://github.com/Mvkarthikeya07/J.A.R.V.I.S-Autonomous-AI-Desktop-Assistant-with-Real-Time-Voice-Control) |
-| **SmartAttend** | Multi-role YOLOv8 + LBPH mobile face recognition attendance system with 7-of-10 temporal voting, auto-retraining, salted SHA-256 + OTP, and MJPEG streaming. | [Repo ↗](https://github.com/Mvkarthikeya07/SmartAttend-AI-Powered-Mobile-Face-Recognition-Attendance-Management-System) |
 
 ---
 
