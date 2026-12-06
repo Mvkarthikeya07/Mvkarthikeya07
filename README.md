@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,45:0c4a6e,100:312e81&height=210&section=header&text=Mannava%20Venkata%20Karthikeya&fontSize=38&fontColor=38BDF8&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%204%20Published%20Patents%20%E2%80%A2%205%20Journal%20Papers%20%E2%80%A2%2040%2B%20Projects&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Hero Wave Banner" />
 
 <!-- Animated Live Typing Terminal Subheader -->
-<a href="https://github.com/Mvkarthikeya07/Portfolio">
+<a href="https://mvkarthikeya-portfolio.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=%3E_Building+Real-Time+Edge+Computer+Vision+%26+ADAS+Perception+(91%25+mAP);%3E_Architecting+Cognitive+World+Models+%26+Multi-Agent+Concurrency+Control;%3E_4+Published+Indian+Patents+%7C+5+Peer-Reviewed+Papers+(93%2F100+IJERT);%3E_National-Level+Table+Tennis+Athlete+%E2%80%A2+India+Rank+%235+%E2%80%A2+Full+Scholarship" alt="Animated Typing SVG" />
 </a>
 
