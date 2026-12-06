@@ -1,143 +1,98 @@
-<!-- Banner -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=M+V+Karthikeya" alt="M V Karthikeya" />
-</h1>
+<div align="center">
 
-<h3 align="center">
-🚀 Computer Vision Engineer • AI Developer • Research-Oriented Builder
-</h3>
+<!-- Animated Typing Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Mannava+Venkata+Karthikeya;AI%2FML+Engineer+%C2%B7+Computer+Vision+%C2%B7+Multi-Agent+Systems;4+Published+Indian+Patents+%C2%B7+5+Peer-Reviewed+Journal+Papers;National-Level+Table+Tennis+Athlete+(India+Rank+%235)" alt="Typing SVG" />
 
-<p align="center">
-  Building intelligent systems using Computer Vision, Machine Learning, Predictive Analytics, and AI-driven Automation.
-</p>
+**B.Tech CSE (Artificial Intelligence & Machine Learning) · SRM Institute of Science and Technology (`8.80 / 10 CGPA`)**  
+Guntur, Andhra Pradesh, India
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/m-v-karthikeya-b26a2131b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&maxAge=2592000"/>
-  </a>
-</p>
+[![3D Portfolio](https://img.shields.io/badge/3D_Interactive_Portfolio-Repo-0ea5e9?style=for-the-badge&logo=threedotjs&logoColor=white)](https://github.com/Mvkarthikeya07/Portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-v-karthikeya-b26a2131b/)
+[![Email](https://img.shields.io/badge/Email-km4805%40srmist.edu.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:km4805@srmist.edu.in)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mvkarthikeya07&label=Profile%20Views&color=0e75b6&style=flat-square"/>
-</p>
+</div>
 
 ---
 
-# 👨‍💻 About Me
+### Executive Snapshot
 
-Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, with a core focus on Computer Vision, Intelligent Systems, and Applied ML. I bridge the gap between theoretical models and clean, resource-efficient system implementations.
+> I take AI systems from **research formulation and patentable architecture** to **evaluated, real-time deployed software** across Computer Vision, Multi-Agent Orchestration, Edge Biometrics, and Explainable AI.
 
-- 🏓 **National-Level Athlete:** Represented Andhra Pradesh in national-level table tennis competitions. Competitive sports instilled the high-level discipline, resilience, and rapid adaptability that govern my approach to software engineering and research.
-- 🔬 **System Developer:** Experienced in designing and deploying practical AI applications across Computer Vision, Forecasting, NLP, and Desktop Automation.
-- 🎯 Research Focus: Building reproducible AI systems with a strong interest in Computer Vision, Intelligent Systems, and real-world AI deployment.
-
----
-
-# 🔬 Research Interests
-
-- **Computer Vision & Scene Understanding:** Low-latency object tracking, spatial geometry, and video analysis loops.
-- **Edge AI Optimization:** Streamlining deep networks to run efficiently on resource-constrained hardware.
-- **Intelligent Automation:** Event-driven architectures and context-aware autonomous software agents.
-- **Applied Deep Learning in Healthcare:** High-accuracy predictive modeling using medical imaging datasets.
+| Published Patents | Peer-Reviewed Papers | End-to-End Projects | Industry Internships | Hackathons | Minor Project Score |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **4** *(All Published)* | **5** *(93/100 IJERT)* | **40+** *(Open Source)* | **5** *(On-site & Remote)* | **6** *(National & Intl.)* | **99 / 100** |
 
 ---
 
-# 🧰 Technical Expertise
+### Published Indian Patent Applications (2026)
 
-- **Programming:** `Python` • `C++` • `SQL`
-- **AI & Deep Learning:** `PyTorch` • `OpenCV` • `Scikit-Learn` • `YOLOv8`
-- **Backend & Deployment:** `Flask` • `REST APIs` • `SQLite`
-- **Tools & Environments:** `Git` • `GitHub` • `VS Code` • `Linux`
-
----
-
-# 🏗️ Technical Projects & Case Studies
-
-## 🏎️ 1. Autonomous Driving Perception Framework
-> Real-time hybrid road perception pipeline combining classical computer vision techniques with deep learning.
-
-* **The Challenge:** Pure deep learning networks generate heavy computational overhead on edge nodes, while standalone classical CV algorithms break easily under rapid environmental lighting changes.
-* **The Architecture:** Engineered a hybrid processing pipeline. Lane boundary localization uses a sequential OpenCV pipeline (CLAHE $\to$ Region of Interest filtering $\to$ Bird's Eye View transformation $\to$ Sliding Window profiling $\to$ Polynomial Curve Fitting). This runs concurrently alongside a GPU-accelerated **YOLOv8s** architecture targeted specifically at road-relevant COCO classes to save processing cycles.
-* **Performance:** Implements a multi-threaded execution queue with an integrated visualization dashboard for real-time inference logging and class-specific threshold adjustments.
+| Application / Pub. No. | Invention & Core Technical Architecture | Filed / Status |
+| :--- | :--- | :---: |
+| **`202641094118`** | **Secure, Session-Gated, Real-Time Indoor Object Detection** — Post-inference semantic class-whitelist filtering (zero retraining) coupled with route-independent cryptographic session gating across continuous multipart streams & REST endpoints over a singly-loaded multi-threaded model. | Aug 4, 2026 · **Published** |
+| **`202641094119`** *(Sole Inventor)* | **Dependency-Aware Concurrency Control for Multi-Agent Computing Systems** — Field-level dependency graphs, optimistic concurrency control (OCC), copy-on-write (CoW) state isolation, multimodal confidence normalization, and bounded agent invocation cascades. | Aug 4, 2026 · **Published** |
+| **`202641083844`** | **AEGISAI: Offline Biometric Authentication System** — Edge CPU-based neural face recognition with multi-stage liveness detection, adaptive authentication, and resilience against presentation & replay attacks. | Jul 31, 2026 · **Published** |
+| **`202641039229`** *(`IN202641039229 A1`)* | **Autonomous Driving & Advanced Driver Assistance Systems (ADAS)** — Multi-sensor perception, computer vision, trajectory planning, and intelligent decision-making for vehicle safety and navigation. | Mar 27, 2026 · **Published** |
 
 ---
 
-## 🔒 2. Real-Time Indoor Object Detection Platform
-> Secured web-based computer vision platform for authenticated live stream video monitoring.
+### Peer-Reviewed Journal Publications
 
-* **The Challenge:** Most standard model implementations operate purely as local script windows, lacking network access boundaries, stream security layers, or target filtering.
-* **The Architecture:** Developed a secure web ecosystem around a **YOLOv8m network (25.9M parameters)** to reduce geometric shape misclassifications common in lighter models. The application uses server-side whitelisting to filter out irrelevant categories down to 40 core indoor classes, handles explicit $BGR \to RGB$ array channel alignment to preserve validation accuracy, and broadcasts frames over a multi-threaded real-time video streaming architecture.
-* **Security:** Gated all streaming routes behind signed, session-based authentication blocks (`SECRET_KEY`) to eliminate unauthorized endpoint access.
-
----
-
-## 🤖 3. J.A.R.V.I.S: Autonomous AI Desktop Assistant
-> Multi-threaded system automation assistant driven by conversational natural language intent.
-
-* **The Challenge:** Bypassing hardcoded, brittle keyword matching strings that fail when user phrasing varies, and managing deep OS-level automation safely without triggering execution locks.
-* **The Architecture:** Programmed an object-oriented Python automation loop integrating the **Claude LLM API** as its core reasoning planner. The engine interprets natural spoken intent, maps multi-step instructions into clear execution tasks, and dispatches them safely to low-level system controllers (handling application launches, file systems, and web automation).
-* **Latency:** Built on an event-driven, non-blocking multi-threaded framework. Processes end-to-end loops in **~1 second** using an instant, completely offline text-to-speech module.
+1. **A Data-Driven Framework for Student Retention and Academic Risk Prediction using Machine Learning**  
+   *International Journal of Engineering Research & Technology (IJERT)* · Apr 2026 · **`93/100` Peer Review Score** · [Read Paper](https://www.ijert.org/a-data-driven-framework-for-student-retention-and-academic-risk-prediction-using-machine-learning-ijertv15is040138)
+2. **An Explainable Deterministic Framework for Preventive Health Risk Stratification with Multilingual Decision Support for Low-Resource Environments**  
+   *Indian Journal of Computer Science and Technology (INDJCST)* · Mar 2026 · [Read Paper](https://www.indjcst.com/archives/paper-details?paperid=290&papertitle=an-explainable-deterministic-framework-for-preventive-health-risk-stratification-with-multilingual-decision-support-for-low-resource-environments)
+3. **A Machine Learning-Based Approach for Automobile Price Prediction**  
+   *International Journal of Research and Analytical Reviews (IJRAR)* · Dec 2025 · [Read Paper](https://www.ijrar.org/viewfull.php?p_id=IJRAR25D2970)
+4. **Predictive Modeling of Wine Quality Using Advanced Machine Learning Techniques**  
+   *IJIRT (Vol. 12, Issue 6)* · Nov 2025 · [Read Paper](https://ijirt.org/article?manuscript=187067)
+5. **Comparative Analysis of User-Based and Item-Based Collaborative Filtering Using the MovieLens Dataset**  
+   *IJIREEICE (Vol. 13, Issue 11)* · Nov 2025 · [Read Paper](https://ijireeice.com/papers/comparative-analysis-of-user-based-and-item-based-collaborative-filtering-using-the-movielens-dataset/)
 
 ---
 
-## 🎯 4. AI-Driven Adaptive Interview Simulation Platform
-> Adaptive interview simulation system with dynamic question routing and real-time proctoring using computer vision.
+### Flagship Open-Source Systems
 
-* **The Challenge:** Creating a technical screening tool that dynamically measures engineering depth instead of presenting flat, static question lists, while ensuring compliance verification in the background.
-* **The Architecture:** Implemented an NLP evaluation system that scores user text responses for semantic completeness and dynamically shifts the complexity of subsequent interview questions. Operating on a separate background thread is a concurrent OpenCV pipeline that processes the camera feed to monitor facial gaze direction matrices and flag unauthorized secondary hardware presence.
-
----
-
-## 🌧️ 5. HydraCast: Predictive Rainfall Forecasting Analytics System
-> Lightweight regional forecasting analytics platform optimizing time-series predictions for CPU-bound execution.
-
-* **The Challenge:** Regional meteorological time-series operations typically default to complex deep learning models (LSTMs), introducing high training instability, hardware dependencies, and deployment friction.
-* **The Architecture:** Designed an efficient analytics framework driven by a `RandomForestRegressor` ensemble ($50\ trees,\ max\_depth=8$). The data pipeline ingestion layer uses an optimized vector `.melt()` strategy to parse non-standard tabular data, structures properties across a rolling 10-day history matrix, and generates clean 7-day rainfall forecasts using recursive prediction.
-* **Latency:** Generates localized forecasts in under **100ms** utilizing parallelized CPU processing threads (`n_jobs=-1`) with zero neural compute dependencies.
+| System | Engineering Focus & Verified Highlights | Repository |
+| :--- | :--- | :---: |
+| **MHPF** | Confidence-Driven Adaptive Fusion (CDAF) between classical CV & YOLOv8 — **`91% mAP@0.5`**, **`86% lane mIoU`**, **`<35 ms @ 28 FPS`** on edge GPU, zero LiDAR, validated across 45+ scenarios (`99/100` Minor Project, Tata InnoVent-27). | [Code](https://github.com/Mvkarthikeya07/Modular-Hybrid-Perception-Framework-for-Real-Time-Lane-and-Traffic-Object-Detection) |
+| **NEXUS-DMS** | Real-time multimodal driver vigilance fusing MediaPipe FaceMesh (`EAR/MAR`, head pose) + YOLOv8 phone detection + multi-layer false-positive filter + Twilio GPS/SMS alerts (**`25–30 FPS` on CPU**). | [Code](https://github.com/Mvkarthikeya07/NEXUS-DMS-A-Multimodal-AI-Framework-for-Real-Time-Driver-Vigilance-Monitoring) |
+| **CityVerse** | Cognitive World Model for autonomous smart-city simulation, spatial reasoning, and multi-agent urban planning. | [Code](https://github.com/Mvkarthikeya07/CityVerse-A-Cognitive-World-Model-for-Autonomous-Smart-City-Simulation-and-Planning) |
+| **FINSAGE AI** | Autonomous multi-agent financial intelligence platform (Engagement Agent, Understanding Agent, What-If Simulator) built for **SBI Hackathon 2026**. | [Code](https://github.com/Mvkarthikeya07/FINSAGE-AI-Autonomous-Multi-Agent-Financial-Intelligence-Platform) |
+| **J.A.R.V.I.S** | Voice-controlled autonomous AI desktop assistant with wake-word detection & multi-step LLM reasoning (**Shortlisted in Idea & Build rounds, OSC AI Build 1.0**). | [Code](https://github.com/Mvkarthikeya07/J.A.R.V.I.S-Autonomous-AI-Desktop-Assistant-with-Real-Time-Voice-Control) |
+| **SmartAttend** | Multi-role YOLOv8 + LBPH mobile face recognition attendance system with 7-of-10 temporal voting, auto-retraining, salted SHA-256 + OTP, and MJPEG streaming. | [Code](https://github.com/Mvkarthikeya07/SmartAttend-AI-Powered-Mobile-Face-Recognition-Attendance-Management-System) |
 
 ---
 
-# 📊 GitHub Performance & Analytics
+### Industry Experience & National Competitions
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mvkarthikeya07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mvkarthikeya07&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
-</p>
+<details>
+<summary><b>5 Internships — Computer Vision, Machine Learning & Enterprise DBMS</b></summary>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mvkarthikeya07&theme=tokyonight&hide_border=true" height="180"/>
-</p>
+- **InTakeoff** · *Machine Learning Intern* (Remote · Apr–Jun 2026) — Applied Python ML pipelines; Internship Completion Certificate.
+- **Embsys Intelligence Pvt Ltd** · *Computer Vision Intern* (On-site, Chennai · Feb–Apr 2026) — Production computer vision & YOLOv8 object detection pipelines.
+- **SkillFied Mentor** · *Machine Learning Engineer Intern* (Remote · Dec 2025–Jan 2026) — Healthcare & environmental regression modeling (`R²`, `RMSE`) and Flask deployment.
+- **InternPe** · *AI/ML Intern* (Remote · Nov–Dec 2025) — Feature engineering and comparative ML model benchmarking.
+- **Rashtriya Ispat Nigam Limited (RINL)** · *Database Management System Intern* (On-site, Visakhapatnam · Dec 2024–Jan 2025) — Enterprise SQL & ERP database workflows.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mvkarthikeya07&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</p>
+</details>
 
----
+<details>
+<summary><b>6 Hackathons & 21+ Verified Credentials (NPTEL 98% · Docker/K8s · Microsoft · Cisco · AWS/IBM)</b></summary>
 
-# 🏆 Profile Highlights
+- **Tata Technologies InnoVent-27** (2026): National Innovation Challenge (671+ colleges, 20,000+ innovators) — *AI at the Edge (ADAS)*.
+- **OSC AI Build 1.0** (May–Jun 2026): Shortlisted across both Idea & Build elimination checkpoints with *J.A.R.V.I.S*.
+- **HACKELITE 2026** (Feb 2026): **Certificate of Merit**, 24-Hour Hackathon, SRM IST (`SRMIST-FET- VDP/HACKELITE- 2026/Final/ 48`).
+- **SBI Hackathon 2026** (Global Fintech Fest): Built *FINSAGE AI* multi-agent banking platform.
+- **AXIOML 2026** (Feb 2026) & **INNOCLASH'26** (Feb 2026, 24-hr International SDG Hackathon).
+- **Selected Certifications**: *Programming in Java – NPTEL Elite (98%)* · *Introduction to Machine Learning (NPTEL IIT Kharagpur)* · *Docker & Kubernetes Zero to Hero (33h)* · *A Deep Understanding of Deep Learning (Udemy)* · *Generative AI with LLMs (AWS & DeepLearning.AI)* · *Introduction to Neural Networks (Johns Hopkins)* · *SOAR – AI to be Aware (Microsoft)* · *Introduction to Modern AI (Cisco)* · *Machine Learning & AI (Vodafone Idea Foundation)* · *IBM Data Science & GenAI* · *Compiler Design (European Open University)* · *IoT 201 (Infosys Springboard)*.
 
-* 🏓 **National Table Tennis Player:** Represented Andhra Pradesh; driven by routine, hard discipline, and systematic practice.
-* 🚀 **Systems-Minded Developer:** Passionate about deploying production-ready AI beyond notebook environments.
-* 📚 **Research & Benchmarking Focus:** Emphasizing clear code quality, clean documentation, and mathematical optimization.
-
----
-
-# 🤝 Open to Collaboration
-
-I am open to connecting with engineers, researchers, and labs for initiatives involving:
-- Computer Vision Research & Pipeline Optimization
-- Open-Source Machine Learning Infrastructure
-- Intelligent Desktop Automation Systems
-- Applied Machine Learning & Predictive Analytics
+</details>
 
 ---
 
-# 📫 Connect With Me
+### Core Stack
 
-- **LinkedIn:** [M V Karthikeya](https://www.linkedin.com/in/m-v-karthikeya-b26a2131b/)
-- **GitHub:** [Mvkarthikeya07](https://github.com/Mvkarthikeya07)
-- **Email:** [mv.karthikeya2005@gmail.com](mailto:mv.karthikeya2005@gmail.com)
-
----
-
-> *“The true value of AI lies not in training models, but in engineering systems that reliably solve real-world problems.”*
+```text
+Languages    : Python · Java · SQL · JavaScript · C
+AI & Vision  : YOLOv8 · OpenCV · MediaPipe · PyTorch/Deep Learning · Scikit-learn · Multi-Agent Systems · Explainable AI · NLP
+Systems/Ops  : Docker · Kubernetes (K8s) · Flask · Streamlit · MySQL · SQLite · REST APIs · Three.js · Git/GitHub
